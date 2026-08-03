@@ -1,0 +1,28 @@
+# Compiled provider binary
+terraform-provider-kuvasz
+dist/
+
+# Terraform working files. .tfvars and .tfstate routinely hold API keys and
+# other secrets, so they never belong in this repository.
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local environment
+.env
+.envrc
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
